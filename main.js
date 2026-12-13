@@ -10,6 +10,7 @@ import {
   switchChain,
 } from "./wallet.js";
 import { isAddress } from "viem";
+import { findReceipts } from "./history.js";
 import proofs from "./proofs.json";
 const $ = (s) => document.querySelector(s),
   el = (id) => $("#" + id);
@@ -25,7 +26,7 @@ const esc = (s) =>
 const explorer = "https://explorer-studio.genlayer.com/";
 const link = (h) =>
   /^0x[a-fA-F0-9]{64}$/.test(h)
-    ? '<a target="_blank" href="' + explorer + "tx/" + h + '">Receipt ↗</a>'
+    ? '<a target="_blank" href="' + explorer + "tx/" + h + '">View receipt</a>'
     : "";
 const time = (n) =>
   [Math.floor(n / 60000), Math.floor(n / 1000) % 60]
@@ -70,7 +71,7 @@ async function authorize(entry) {
   modal.close();
   try {
     await connect(entry);
-    if (!pending) progress.hidden = true;
+    if (!pending && !progress.querySelector("a")) progress.hidden = true;
   } catch {
     message("Authorization declined or unavailable. Connect again when ready.");
   }
@@ -157,10 +158,22 @@ async function load(n) {
   controls();
   try {
     const size = await read(address, 0);
-    n = n > 0 && n <= size ? n : size;
+    n = Number.isInteger(n) && n > 0 && n <= size ? n : size;
     const data = n ? await read(address, n) : null;
     count = size;
     show = data;
+    if (data && !proofs[n]) {
+      findReceipts(data)
+        .then((found) => {
+          for (const [i, h] of Object.entries(found)) refs[n + "-" + i] = h;
+          if (show === data)
+            for (const slot of document.querySelectorAll("[data-proof]"))
+              slot.innerHTML = proof(n, +slot.dataset.proof);
+        })
+        .catch(() => {
+          /* Evidence lookup is optional. Final state is authoritative. */
+        });
+    }
     if (n) history.replaceState(null, "", "#" + n);
     el("number").innerHTML = Array.from(
       { length: size },
@@ -240,13 +253,13 @@ function render() {
  ${sealed ? '<div class="row"><small>MIC</small><b>Talk break</b><code>' + time(cursor) + " → " + time(limit) + "</code><b>" + time(delta) + "</b></div>" : ""}
  <p>${hint}</p><button class="primary" id="${sealed ? "export" : "edit"}">${sealed ? "↓ Export cue sheet" : "Arrange tracks →"}</button></section>
  <section class="notes"><small>YOUR ROLE / ${role()}</small><h2>Session notes</h2>
- Producer · ${proof(n, 0)}<code>${producer}</code>Guest DJ<code>${dj}</code>
+ Producer · <span data-proof="0">${proof(n, 0)}</span><code>${producer}</code>Guest DJ<code>${dj}</code>
  <p>Validators independently match Apple US song IDs and durations. A set at or below the slot limit locks automatically.</p>
  </section></div><section class="history"><h2>Take history</h2>${
    takes
      .map(
        (a, i) =>
-         `<details><summary>Take ${i + 1} · ${time(a.total)} · ${a.total > limit ? "Over by " + time(a.total - limit) : "Locked"} </summary><p>${a.tracks.map((x) => esc(x[2]) + " · " + time(x[3])).join("<br>")}</p><a href="https://itunes.apple.com/lookup?id=${a.ids}" target="_blank">Apple lookup ↗</a> ${proof(n, i + 1)}</details>`,
+         `<details><summary>Take ${i + 1} · ${time(a.total)} · ${a.total > limit ? "Over by " + time(a.total - limit) : "Locked"} </summary><p>${a.tracks.map((x) => esc(x[2]) + " · " + time(x[3])).join("<br>")}</p><a href="https://itunes.apple.com/lookup?id=${a.ids}" target="_blank">Apple lookup</a> <span data-proof="${i + 1}">${proof(n, i + 1)}</span></details>`,
      )
      .reverse()
      .join("") || "Waiting for the DJ."
@@ -444,7 +457,7 @@ async function check() {
   busy = true;
   controls();
   try {
-    message("Waiting for consensus and finality…", hash);
+    message("Submitted · Waiting for consensus and finality…", hash);
     r = receipt(await final(hash));
     if (r.status !== "FINALIZED" || !r.execution) throw Error();
   } catch {

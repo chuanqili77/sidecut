@@ -40,6 +40,7 @@ function discover() {
 }
 export const wallet = {
   address: "",
+  local: undefined,
   network: 0,
   name: "",
   balance: "…",
@@ -58,6 +59,7 @@ function clear() {
   localStorage.removeItem(key);
   Object.assign(wallet, {
     address: "",
+    local: undefined,
     network: 0,
     name: "",
     balance: "…",
