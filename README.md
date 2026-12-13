@@ -2,7 +2,7 @@
 
 [Open the radio desk](https://chuanqili77.github.io/sidecut/) · [Deployment](https://explorer-studio.genlayer.com/tx/0x681de57514c8873019de263cd4fd98af187674215fc5326844dbfde91cd24ad8)
 
-A community station gives a guest DJ a fixed slot. Sidecut turns the DJ's sequence of Apple Music US song IDs into a sealed, timed running order. Producers cannot edit submitted durations. DJs cannot overrun the slot or replace the accepted set.
+A community station gives a guest DJ a fixed slot. Sidecut turns the DJ's sequence of Apple Music US song IDs into a sealed, timed running order. Producers cannot edit submitted durations. Over-limit takes are recorded as OVERRUN but cannot seal the slot. Only a fitting take locks the running order, after which neither the producer nor the DJ can replace it.
 
 ## Use the desk
 
@@ -16,6 +16,12 @@ A community station gives a guest DJ a fixed slot. Sidecut turns the DJ's sequen
 Contract `0x8978a6D94A5e75d8df3C58E880ECe118f6570E11` uses a numbered TreeMap. The next number prevents replayed bookings. A revision index protects against stale edits. Only the assigned DJ can call cut. The contract fixes the Apple lookup endpoint, checks completeness, type, ID uniqueness and duration bounds, then restores the requested ordering. GenLayer strict equality compares independently fetched normalized tuples including title, artist and duration. The deterministic transition uses integer milliseconds. A missing song, bad response or failed agreement cannot seal a take.
 
 The US catalogue remains a common source of trust. Durations exclude crossfades, edits and station processing. Sidecut does not play audio or grant rights. A lost DJ key requires a new slot. Unbounded programme and revision growth can increase read costs. Slot numbers compete globally. Refresh if another producer booked first. The two published examples have curated receipt links. For other slots, the desk queries Studionet history and matches finalized, successful calls to the recorded actor and arguments. Hashes are also cached by the submitting browser. The history endpoint can become slow or unavailable. Run `node tests/history.js` to check both examples against the live index. The contract remains the source of the running order.
+
+## Operating Model
+
+Sidecut is designed for recurring community-radio programming. Producers create a new slot for each programme, assign guest DJs, and export sealed cue sheets into their existing playout workflows.
+
+The project is MIT-licensed and can be self-hosted by participating stations. The current release does not provide subscriptions, advertising, payments, escrow, audio streaming or music licensing. Ongoing operation relies on participating radio communities and open-source maintainers.
 
 ## Build and verify
 

@@ -42,7 +42,7 @@ let show,
   loading = false;
 let refs = JSON.parse(localStorage.getItem("receipts") || "{}");
 const proof = (n, i) => link(proofs[n]?.[i] || refs[n + "-" + i]);
-el("contract").href = explorer + "tx/" + proofs.deploy;
+el("contract").href = explorer + "address/" + address;
 el("contract").title = address;
 function message(text, hash, again) {
   progress.hidden = false;

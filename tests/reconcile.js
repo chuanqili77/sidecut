@@ -20,6 +20,9 @@ for (const series of [script, browser]) {
       t.consensus_data.leader_receipt[0].execution_result,
       event.execution,
     );
+    const detail = await rpc.getTransaction({ hash: event.hash });
+    assert.equal(detail.result_name, event.consensus);
+    assert.equal(t.num_of_initial_validators, event.validators);
     assert.equal(event.consensus, "MAJORITY_AGREE");
     assert.deepEqual(t.consensus_data.votes, event.votes);
     if (event.execution === "ERROR")
