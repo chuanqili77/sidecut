@@ -28,3 +28,5 @@ Use Node 24 and npm ci. Run npm run dev locally or npm run build for the relativ
 - For a **new** live run only, `node tests/session.js` creates a slot. For browser signing build with `npm run build -- --mode acceptance --outDir .browser`, install Python Playwright and Chromium, then run `python tests/browser.py`. Both use fresh in-memory SDK accounts and send real testnet transactions. The production bundle excludes the local signer module.
 
 MIT. Dependencies retain their respective licenses.
+
+[Signed runs, verification commands and public interface captures](evidence/README.md)
