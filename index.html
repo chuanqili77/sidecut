@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sidecut — Radio running orders</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><i></i>sidecut</a
+      ><span class="tag">COMMUNITY RADIO / PROGRAMMING</span>
+      <div id="account"></div>
+    </header>
+    <main>
+      <div id="lab"></div>
+      <section class="bar">
+        <div>
+          <small>ON THE DESK</small
+          ><select id="number" aria-label="Browse slots"></select>
+        </div>
+        <button id="reload">↻ Refresh</button
+        ><button class="primary" id="new">＋ New slot</button>
+      </section>
+      <aside id="progress" hidden aria-live="polite"></aside>
+      <div id="desk"><p>Reading the final schedule…</p></div>
+      <footer>
+        Stable Studionet · 61999 <a id="contract" target="_blank">Contract ↗</a>
+        <a href="https://github.com/chuanqili77/sidecut">Source ↗</a>
+      </footer>
+    </main>
+    <dialog id="modal">
+      <button id="close" aria-label="Close">×</button>
+      <div id="panel"></div>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

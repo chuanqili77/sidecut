@@ -1,0 +1,687 @@
+[
+  {
+    "name": "book",
+    "args": [
+      "After the Rain",
+      "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+      420,
+      1
+    ],
+    "hash": "0xe99a84f772a8c40dec6bace557ef04a512410e6b23361e1b8159ca0c09a3eead",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xc052F161a3B4611d33130036a85A98297822B5dD",
+    "validators": 5,
+    "votes": {
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "OPEN",
+      "takes": []
+    }
+  },
+  {
+    "name": "overrun",
+    "args": [
+      1,
+      0,
+      "1441164430,1441164587"
+    ],
+    "hash": "0xcfeef7e73c700e32267379aa8c0266a3fd3f7ab9158a950e2fb193a05c0135ff",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "APQHW1siMTQ0MTE2NDQzMCIsICJUaGUgQmVhdGxlcyIsICJDb21lIFRvZ2V0aGVyIiwgMjU4OTQ3XSwgWyIxNDQxMTY0NTg3IiwgIlRoZSBCZWF0bGVzIiwgIkkgV2FudCBZb3UgKFNoZSdzIFNvIEhlYXZ5KSIsIDQ2NzMyMF1d",
+        "status": "return",
+        "payload": {
+          "raw": [
+            244,
+            7,
+            91,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            52,
+            51,
+            48,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            67,
+            111,
+            109,
+            101,
+            32,
+            84,
+            111,
+            103,
+            101,
+            116,
+            104,
+            101,
+            114,
+            34,
+            44,
+            32,
+            50,
+            53,
+            56,
+            57,
+            52,
+            55,
+            93,
+            44,
+            32,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            56,
+            55,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            73,
+            32,
+            87,
+            97,
+            110,
+            116,
+            32,
+            89,
+            111,
+            117,
+            32,
+            40,
+            83,
+            104,
+            101,
+            39,
+            115,
+            32,
+            83,
+            111,
+            32,
+            72,
+            101,
+            97,
+            118,
+            121,
+            41,
+            34,
+            44,
+            32,
+            52,
+            54,
+            55,
+            51,
+            50,
+            48,
+            93,
+            93
+          ],
+          "readable": "\"[[\\\"1441164430\\\", \\\"The Beatles\\\", \\\"Come Together\\\", 258947], [\\\"1441164587\\\", \\\"The Beatles\\\", \\\"I Want You (She's So Heavy)\\\", 467320]]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "OVERRUN",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        }
+      ]
+    }
+  },
+  {
+    "name": "duplicate",
+    "args": [
+      1,
+      1,
+      "1441164430,1441164587"
+    ],
+    "hash": "0x4fca18bbb2bee3495a045d10a23a6620cc1affe0f940b99a63da05b2ea6230a6",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+    "validators": 5,
+    "votes": {
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AVJldmlzZSB0aGUgdHJhY2sgbGlzdA==",
+      "status": "rollback",
+      "payload": "Revise the track list"
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "OVERRUN",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        }
+      ]
+    }
+  },
+  {
+    "name": "wrong role",
+    "args": [
+      1,
+      1,
+      "1441164589,1441164590"
+    ],
+    "hash": "0x6508181a9dd8f7c79852feb3f08e2347a89dc2fb63a7a4a34426fbc0df4d5c00",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xc052F161a3B4611d33130036a85A98297822B5dD",
+    "validators": 5,
+    "votes": {
+      "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AUFzc2lnbmVkIERKIG9ubHk=",
+      "status": "rollback",
+      "payload": "Assigned DJ only"
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "OVERRUN",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        }
+      ]
+    }
+  },
+  {
+    "name": "missing",
+    "args": [
+      1,
+      1,
+      "1441164589,1"
+    ],
+    "hash": "0x2b5b0dff10d47bac8ba7befc59d7c1ea4e813e8ea2847e1e9af5ae514a0cda87",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+      "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "AVNvbmcgbWlzc2luZyBmcm9tIFVTIGNhdGFsb2d1ZQ==",
+        "status": "rollback",
+        "payload": "Song missing from US catalogue"
+      }
+    },
+    "reason": {
+      "raw": "AVNvbmcgbWlzc2luZyBmcm9tIFVTIGNhdGFsb2d1ZQ==",
+      "status": "rollback",
+      "payload": "Song missing from US catalogue"
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "OVERRUN",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        }
+      ]
+    }
+  },
+  {
+    "name": "lock",
+    "args": [
+      1,
+      1,
+      "1441164589,1441164590"
+    ],
+    "hash": "0xe04bd2e8d109aa27e0a33c7f66c42b9da8400c21ca87a010f817fa6bb397cd9e",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+    "validators": 5,
+    "votes": {
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+      "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "APwGW1siMTQ0MTE2NDU4OSIsICJUaGUgQmVhdGxlcyIsICJIZXJlIENvbWVzIHRoZSBTdW4iLCAxODU3MzNdLCBbIjE0NDExNjQ1OTAiLCAiVGhlIEJlYXRsZXMiLCAiQmVjYXVzZSIsIDE2NTY2N11d",
+        "status": "return",
+        "payload": {
+          "raw": [
+            252,
+            6,
+            91,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            56,
+            57,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            72,
+            101,
+            114,
+            101,
+            32,
+            67,
+            111,
+            109,
+            101,
+            115,
+            32,
+            116,
+            104,
+            101,
+            32,
+            83,
+            117,
+            110,
+            34,
+            44,
+            32,
+            49,
+            56,
+            53,
+            55,
+            51,
+            51,
+            93,
+            44,
+            32,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            57,
+            48,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            66,
+            101,
+            99,
+            97,
+            117,
+            115,
+            101,
+            34,
+            44,
+            32,
+            49,
+            54,
+            53,
+            54,
+            54,
+            55,
+            93,
+            93
+          ],
+          "readable": "\"[[\\\"1441164589\\\", \\\"The Beatles\\\", \\\"Here Comes the Sun\\\", 185733], [\\\"1441164590\\\", \\\"The Beatles\\\", \\\"Because\\\", 165667]]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "LOCKED",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        },
+        {
+          "ids": "1441164589,1441164590",
+          "tracks": [
+            [
+              "1441164589",
+              "The Beatles",
+              "Here Comes the Sun",
+              185733
+            ],
+            [
+              "1441164590",
+              "The Beatles",
+              "Because",
+              165667
+            ]
+          ],
+          "total": 351400
+        }
+      ]
+    }
+  },
+  {
+    "name": "sealed",
+    "args": [
+      1,
+      2,
+      "1441164430,1441164587"
+    ],
+    "hash": "0xb009c75d61a1312cdfa4a991d53c11b0c295c4a5181fe44b12749e89e3b78ac9",
+    "status": "FINALIZED",
+    "execution": "ERROR",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x1D677D27f3557eDE6445217c00f962e7D9EdBac7",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AUxvY2tlZCBvciBzdGFsZSB0YWtl",
+      "status": "rollback",
+      "payload": "Locked or stale take"
+    },
+    "latestFinal": {
+      "number": 1,
+      "title": "After the Rain",
+      "dj": "0x1d677d27f3557ede6445217c00f962e7d9edbac7",
+      "producer": "0xc052f161a3b4611d33130036a85a98297822b5dd",
+      "limit": 420000,
+      "state": "LOCKED",
+      "takes": [
+        {
+          "ids": "1441164430,1441164587",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164587",
+              "The Beatles",
+              "I Want You (She's So Heavy)",
+              467320
+            ]
+          ],
+          "total": 726267
+        },
+        {
+          "ids": "1441164589,1441164590",
+          "tracks": [
+            [
+              "1441164589",
+              "The Beatles",
+              "Here Comes the Sun",
+              185733
+            ],
+            [
+              "1441164590",
+              "The Beatles",
+              "Because",
+              165667
+            ]
+          ],
+          "total": 351400
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "hash": "0x681de57514c8873019de263cd4fd98af187674215fc5326844dbfde91cd24ad8",
+  "sourceSha256": "a1e8118a45ca9073d1eff05792f06b058109b0fe39a84a80ce7eae71304fcad6",
+  "from": "0x2A2feedCc563f2Da7CD35950847Dd680ec170AAE",
+  "address": "0x8978a6D94A5e75d8df3C58E880ECe118f6570E11",
+  "chain": 61999,
+  "status": "FINALIZED",
+  "execution": "SUCCESS",
+  "consensus": "MAJORITY_AGREE",
+  "validators": 5,
+  "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+    "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree"
+  },
+  "output": {},
+  "reason": {
+    "raw": "AAA=",
+    "status": "return",
+    "payload": {
+      "raw": [
+        0
+      ],
+      "readable": "null"
+    }
+  },
+  "sourceMatch": true
+}

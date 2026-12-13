@@ -1,0 +1,429 @@
+[
+  {
+    "hash": "0x0394052876ea070628f69c354152ee9790ff8dcf190029f258ff6cbd32362052",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0x76Ca148640b081DFFfAcDF44cb0b2f63791D8811",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+      "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+      "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+    },
+    "output": {},
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "args": [
+      "Blue Hour FM",
+      "0xEB64c918Ed981160f512708eB63A0e266189925f",
+      420,
+      2
+    ],
+    "fn": "book",
+    "latestFinal": {
+      "number": 2,
+      "title": "Blue Hour FM",
+      "dj": "0xeb64c918ed981160f512708eb63a0e266189925f",
+      "producer": "0x76ca148640b081dfffacdf44cb0b2f63791d8811",
+      "limit": 420000,
+      "state": "OPEN",
+      "takes": []
+    }
+  },
+  {
+    "hash": "0xdf413d40d7baecce604a160742def34ea4e686df8ca846c2923752917bcc044f",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xEB64c918Ed981160f512708eB63A0e266189925f",
+    "validators": 5,
+    "votes": {
+      "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+      "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+      "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+      "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+      "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+    },
+    "output": {
+      "0": {
+        "raw": "APQGW1siMTQ0MTE2NDQzMCIsICJUaGUgQmVhdGxlcyIsICJDb21lIFRvZ2V0aGVyIiwgMjU4OTQ3XSwgWyIxNDQxMTY0NTg1IiwgIlRoZSBCZWF0bGVzIiwgIk9oISBEYXJsaW5nIiwgMjA3MjQwXV0=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            244,
+            6,
+            91,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            52,
+            51,
+            48,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            67,
+            111,
+            109,
+            101,
+            32,
+            84,
+            111,
+            103,
+            101,
+            116,
+            104,
+            101,
+            114,
+            34,
+            44,
+            32,
+            50,
+            53,
+            56,
+            57,
+            52,
+            55,
+            93,
+            44,
+            32,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            56,
+            53,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            79,
+            104,
+            33,
+            32,
+            68,
+            97,
+            114,
+            108,
+            105,
+            110,
+            103,
+            34,
+            44,
+            32,
+            50,
+            48,
+            55,
+            50,
+            52,
+            48,
+            93,
+            93
+          ],
+          "readable": "\"[[\\\"1441164430\\\", \\\"The Beatles\\\", \\\"Come Together\\\", 258947], [\\\"1441164585\\\", \\\"The Beatles\\\", \\\"Oh! Darling\\\", 207240]]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "args": [
+      2,
+      0,
+      "1441164430,1441164585"
+    ],
+    "fn": "cut",
+    "latestFinal": {
+      "number": 2,
+      "title": "Blue Hour FM",
+      "dj": "0xeb64c918ed981160f512708eb63a0e266189925f",
+      "producer": "0x76ca148640b081dfffacdf44cb0b2f63791d8811",
+      "limit": 420000,
+      "state": "OVERRUN",
+      "takes": [
+        {
+          "ids": "1441164430,1441164585",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164585",
+              "The Beatles",
+              "Oh! Darling",
+              207240
+            ]
+          ],
+          "total": 466187
+        }
+      ]
+    }
+  },
+  {
+    "hash": "0x20709e7b5291d978c628979629daca2db25de82331b09b418f9dc55bfb0f571f",
+    "status": "FINALIZED",
+    "execution": "SUCCESS",
+    "consensus": "MAJORITY_AGREE",
+    "from": "0xEB64c918Ed981160f512708eB63A0e266189925f",
+    "validators": 5,
+    "votes": {
+      "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+      "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+      "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+      "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+      "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle"
+    },
+    "output": {
+      "0": {
+        "raw": "AIwHW1siMTQ0MTE2NDU4MiIsICJUaGUgQmVhdGxlcyIsICJTb21ldGhpbmciLCAxODIyOTNdLCBbIjE0NDExNjQ1ODkiLCAiVGhlIEJlYXRsZXMiLCAiSGVyZSBDb21lcyB0aGUgU3VuIiwgMTg1NzMzXV0=",
+        "status": "return",
+        "payload": {
+          "raw": [
+            140,
+            7,
+            91,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            56,
+            50,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            83,
+            111,
+            109,
+            101,
+            116,
+            104,
+            105,
+            110,
+            103,
+            34,
+            44,
+            32,
+            49,
+            56,
+            50,
+            50,
+            57,
+            51,
+            93,
+            44,
+            32,
+            91,
+            34,
+            49,
+            52,
+            52,
+            49,
+            49,
+            54,
+            52,
+            53,
+            56,
+            57,
+            34,
+            44,
+            32,
+            34,
+            84,
+            104,
+            101,
+            32,
+            66,
+            101,
+            97,
+            116,
+            108,
+            101,
+            115,
+            34,
+            44,
+            32,
+            34,
+            72,
+            101,
+            114,
+            101,
+            32,
+            67,
+            111,
+            109,
+            101,
+            115,
+            32,
+            116,
+            104,
+            101,
+            32,
+            83,
+            117,
+            110,
+            34,
+            44,
+            32,
+            49,
+            56,
+            53,
+            55,
+            51,
+            51,
+            93,
+            93
+          ],
+          "readable": "\"[[\\\"1441164582\\\", \\\"The Beatles\\\", \\\"Something\\\", 182293], [\\\"1441164589\\\", \\\"The Beatles\\\", \\\"Here Comes the Sun\\\", 185733]]\""
+        }
+      }
+    },
+    "reason": {
+      "raw": "AAA=",
+      "status": "return",
+      "payload": {
+        "raw": [
+          0
+        ],
+        "readable": "null"
+      }
+    },
+    "args": [
+      2,
+      1,
+      "1441164582,1441164589"
+    ],
+    "fn": "cut",
+    "latestFinal": {
+      "number": 2,
+      "title": "Blue Hour FM",
+      "dj": "0xeb64c918ed981160f512708eb63a0e266189925f",
+      "producer": "0x76ca148640b081dfffacdf44cb0b2f63791d8811",
+      "limit": 420000,
+      "state": "LOCKED",
+      "takes": [
+        {
+          "ids": "1441164430,1441164585",
+          "tracks": [
+            [
+              "1441164430",
+              "The Beatles",
+              "Come Together",
+              258947
+            ],
+            [
+              "1441164585",
+              "The Beatles",
+              "Oh! Darling",
+              207240
+            ]
+          ],
+          "total": 466187
+        },
+        {
+          "ids": "1441164582,1441164589",
+          "tracks": [
+            [
+              "1441164582",
+              "The Beatles",
+              "Something",
+              182293
+            ],
+            [
+              "1441164589",
+              "The Beatles",
+              "Here Comes the Sun",
+              185733
+            ]
+          ],
+          "total": 368026
+        }
+      ]
+    }
+  }
+]
